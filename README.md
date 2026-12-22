@@ -2,9 +2,9 @@
 
 ## ¡Hola! Soy Josue 👋
 
-Soy **desarrollador full stack** y creo aplicaciones para la web y Android. Diseño interfaces, desarrollo APIs y modelo los datos que necesita cada aplicación.
+Soy **desarrollador full stack** con foco en **web y Android**. Lo que más disfruto del desarrollo es resolver un problema desde dos perspectivas. Como usuario, quiero saber qué puedo hacer y qué acaba de pasar. Como desarrollador, quiero entender por qué funciona y qué podría fallar.
 
-En **TalentFlow** conecté la interfaz de Next.js con una API en TypeScript para gestionar vacantes y postulaciones. En **Ludix** combiné Kotlin y Spring Boot para que toda una clase pueda jugar en tiempo real desde sus teléfonos.
+Esa curiosidad me lleva de la interfaz al backend y de vuelta. Me interesa tanto cómo responde una pantalla cuando la conexión falla como la forma de diseñar una API que pueda evolucionar sin romper lo que ya funciona.
 
 ## Proyectos destacados
 
