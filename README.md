@@ -2,7 +2,9 @@
 
 ## ¡Hola! Soy Josue 👋
 
-Desarrollo aplicaciones web y móviles. Me interesa cómo sincronizar varios dispositivos en tiempo real. En **Ludix** uso WebSockets para que, cuando el docente lance una pregunta, toda la clase la reciba en sus teléfonos.
+Soy **desarrollador full stack** y creo aplicaciones para la web y Android. Diseño interfaces, desarrollo APIs y modelo los datos que necesita cada aplicación.
+
+En **TalentFlow** conecté la interfaz de Next.js con una API en TypeScript para gestionar vacantes y postulaciones. En **Ludix** combiné Kotlin y Spring Boot para que toda una clase pueda jugar en tiempo real desde sus teléfonos.
 
 ## Proyectos destacados
 
