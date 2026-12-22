@@ -1,6 +1,4 @@
-[![Josue Zapata · Desarrollo full stack y móvil](./art/orbita.png)](https://my-portfolio-josuezv.vercel.app)
-
-<p align="center"><a href="https://my-portfolio-josuezv.vercel.app"><strong>Mi portafolio ↗</strong></a>　 ·　 <a href="https://github.com/Josue-Zapata-v?tab=repositories">Repositorios</a>　 ·　 <a href="https://talent-flow-frontend-zeta.vercel.app">Demo de TalentFlow ↗</a></p>
+![Josue Zapata · Desarrollo full stack y móvil](./art/orbita.png)
 
 ## ¡Hola! Soy Josue 👋
 
